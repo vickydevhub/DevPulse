@@ -5,6 +5,7 @@
 ---
 
 ## 📸 Screenshot
+<img width="1691" height="960" alt="Screenshot 2026-05-30 123001" src="https://github.com/user-attachments/assets/c8a1c8f3-52f2-46eb-825f-b5b7448e322a" />
 
 
 ---
